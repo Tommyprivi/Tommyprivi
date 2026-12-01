@@ -1,4 +1,4 @@
-### Hi there, I'm Tommaso Privitera
+### Hi there, I'm Tommaso 
 
 Software developer focused on building clean, reliable, and efficient digital solutions. Welcome to my GitHub profile, where I share my projects, experiments, and contributions to the open-source community.
 
